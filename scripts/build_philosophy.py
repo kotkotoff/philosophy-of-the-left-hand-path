@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / 'scripts' / 'philosophy'
 ORIGIN = '{{SITE_ORIGIN}}'
 AUTHOR = {'@id': ORIGIN + '/#author'}
-STYLESHEET = 'styles.' + hashlib.sha256((ROOT / 'styles.css').read_bytes()).hexdigest()[:16] + '.css'
+CSS_BYTES = (ROOT / 'styles.css').read_text(encoding='utf-8').encode('utf-8')
+STYLESHEET = 'styles.' + hashlib.sha256(CSS_BYTES).hexdigest()[:16] + '.css'
 TABS = [('foundations', 'Foundations'), ('tenebrosa', 'Litterae Tenebrarum'), ('glossary', 'Glossary'), ('questions', 'Questions & Answers')]
 BOOKS = dict(zip([
     'Against the Light: The Philosophy of the Left-Hand Path', 'The Black Flame: A Philosophy of Acausality',
@@ -215,7 +216,7 @@ def build():
     (ROOT / 'philosophy').mkdir(exist_ok=True)
     # Publish the exact stylesheet with the HTML, under a content-addressed name.
     # Immutable caches cannot confuse a new CSS revision with an older one.
-    (ROOT / 'philosophy' / STYLESHEET).write_bytes((ROOT / 'styles.css').read_bytes())
+    (ROOT / 'philosophy' / STYLESHEET).write_bytes(CSS_BYTES)
     source = (CONTENT / 'foundations.md').read_text(encoding='utf-8')
     body = longform(source, 'foundations')
     books = []
