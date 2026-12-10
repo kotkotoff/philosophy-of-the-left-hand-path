@@ -35,10 +35,10 @@ for key, filename in [('foundations', 'foundations.md'), ('tenebrosa', 'litterae
     assert [link['href'] for link in doc.select('.contents a')] == ['#' + heading['id'] for heading in headings]
 tenebrosa = soup(ROOT / 'philosophy/tenebrosa.html')
 assert tenebrosa.select_one('blockquote').get_text(strip=True) == 'The holder holds the name; the name holds the sequence.'
-assert tenebrosa.select_one('article a[href="foundations.html"]')
-assert tenebrosa.select_one('article a[href="glossary.html"]')
+assert tenebrosa.select_one('article a[href="/philosophy/foundations"]')
+assert tenebrosa.select_one('article a[href="/philosophy/glossary"]')
 for book in ('litterae-tenebrarum', 'ostia-tenebrosa', 'glossa-tenebrosa', 'rima-tenebrarum'):
-    assert tenebrosa.select_one(f'article a[href="../philosophical-fiction.html#{book}"]')
+    assert tenebrosa.select_one(f'article a[href="/philosophical-fiction#{book}"]')
 pages = list((ROOT / 'philosophy').glob('*.html'))
 titles, descriptions = set(), set()
 for path in pages:
@@ -53,7 +53,8 @@ for path in pages:
     ids = [node['id'] for node in doc.select('[id]')]
     assert len(ids) == len(set(ids)), f'Duplicate anchors: {path}'
     title = doc.title.string
-    assert doc.h1.get_text() == title == doc.select_one('meta[property="og:title"]')['content']
+    assert doc.h1.get_text() == 'Conceptual Framework'
+    assert title == doc.select_one('meta[property="og:title"]')['content']
     description = doc.select_one('meta[name=description]')['content']
     assert title not in titles and description not in descriptions
     titles.add(title); descriptions.add(description)
@@ -91,6 +92,10 @@ for path in pages:
         url = urlsplit(link['href'])
         if url.scheme or url.netloc:
             continue
+        assert not url.path.endswith('.html'), f'Noncanonical HTML href: {link["href"]}'
+        if link.has_attr('data-local-href'):
+            local = urlsplit(link['data-local-href'])
+            assert (path.parent / local.path).is_file(), f'Broken local preview link: {local.path}'
         target = path if not url.path else (ROOT / url.path.lstrip('/') if url.path.startswith('/') else path.parent / url.path)
         if target.is_dir():
             target /= 'index.html'
@@ -101,8 +106,8 @@ for path in pages:
             assert soup(target).find(id=unquote(url.fragment)), f'Broken anchor: {link["href"]}'
 foundations = soup(ROOT / 'philosophy/foundations.html')
 series = next(link for link in foundations.select('article a') if link.get_text() == 'Philosophy of the Left-Hand Path')
-assert series['href'] == '../index.html'
-assert series['data-canonical-href'] == '/'
+assert series['href'] == '/'
+assert series['data-local-href'] == '../index.html'
 assert foundations.select_one('a.skip-link')['href'] == '#content'
 assert foundations.find(id='content') is not None
 for name in ('sitemap.xml', 'sitemap2.xml'):

@@ -192,16 +192,15 @@ def page(key, title, description, body, extra=None, faq=None):
 <nav class="site-nav" aria-label="Primary"><div class="nav-links">
 <a href="/">Books</a><a href="/philosophical-fiction">Philosophical Fiction</a><a href="/other-books">Other Books</a><a href="/philosophy/foundations" aria-current="true">Philosophy</a><a href="/articles">Articles</a><a href="/essays">Essays</a>
 </div></nav>
-<header class="philosophy-header"><h1 class="framework-title">{html.escape(title)}</h1>
+<header class="philosophy-header"><h1 class="framework-title">Conceptual Framework</h1>
 </header>
 <nav class="philosophy-tabs" aria-label="Philosophy section">{nav}</nav>
 <main id="content">{body}</main>
 <footer data-site-footer><p>© 2026 Denys Spirin</p><p>Contact: <a href="mailto:denys.spirin@gmail.com">denys.spirin@gmail.com</a></p></footer>
-<script src="/main.js?v=20260918-backup-address-1" defer></script>
+<script src="/main.js?v=20261210-file-links-1" defer></script>
 </div></body></html>'''
-    # Relative file paths keep file:// previews usable. The Worker substitutes
-    # data-canonical-href when serving HTML, so published links use clean URLs
-    # directly rather than taking a redirect through the preview filenames.
+    # Canonical page links are present in static HTML, even without the Worker
+    # or JavaScript. Local preview paths are used only by main.js under file://.
     def local_link(match):
         url = urlsplit('/' + html.unescape(match[2]))
         path = url.path.lstrip('/') or 'index.html'
@@ -212,7 +211,8 @@ def page(key, title, description, body, extra=None, faq=None):
         if match[1] == 'href' and path.endswith('.html'):
             canonical_path = '/' if path == 'index.html' else '/' + path.removesuffix('.html')
             canonical = urlunsplit(('', '', canonical_path, url.query, url.fragment))
-            attribute += f' data-canonical-href="{html.escape(canonical, quote=True)}"'
+            local = urlunsplit(('', '', relative, url.query, url.fragment))
+            attribute = f'href="{html.escape(canonical, quote=True)}" data-local-href="{html.escape(local, quote=True)}"'
         return attribute
     template = re.sub(r'\b(href|src)="/([^\"]*)"', local_link, template)
     (ROOT / 'philosophy' / (key + '.html')).write_text(template, encoding='utf-8')

@@ -27,12 +27,7 @@ export default {
       return response;
     }
 
-    let body = await response.text();
-    if (contentType.includes('text/html')) {
-      // Only substitute the explicit attribute pair emitted by our builder.
-      // Local files retain their .html hrefs without requiring JavaScript.
-      body = body.replace(/href="[^"]*" data-canonical-href="([^"]*)"/g, 'href="$1"');
-    }
+    const body = await response.text();
     const headers = new Headers(response.headers);
     headers.delete('content-encoding');
     headers.delete('content-length');

@@ -25,12 +25,12 @@ for (const key of ['foundations', 'glossary', 'tenebrosa', 'questions']) {
   assert(!body.includes('{{SITE_ORIGIN}}'));
   assert(body.includes(origin + '/philosophy/' + key));
   assert(!body.includes('data-canonical-href'));
-  assert(!/<a\b[^>]*href="(?!https?:|mailto:)[^"]*\.html(?:[?#][^"]*)?"/.test(body), 'Published links must use clean URLs');
+  assert(!/<a\b[^>]*\shref="(?!https?:|mailto:)[^"]*\.html(?:[?#][^"]*)?"/.test(body), 'Published links must use clean URLs');
   const heading = body.match(/<h1\b[^>]*>([^<]+)<\/h1>/)[1];
-  assert.equal(heading, body.match(/<title>([^<]+)<\/title>/)[1]);
-  assert.equal(heading, body.match(/<meta property="og:title" content="([^"]+)"/)[1]);
+  assert.equal(heading, 'Conceptual Framework');
+  assert.equal(body.match(/<title>([^<]+)<\/title>/)[1], body.match(/<meta property="og:title" content="([^"]+)"/)[1]);
   if (key === 'foundations') {
-    assert(body.includes('<a href="/">Philosophy of the Left-Hand Path</a>'));
+    assert(/<a href="\/"[^>]*>Philosophy of the Left-Hand Path<\/a>/.test(body));
     assert(body.includes('href="/philosophy/glossary"'));
     assert(body.includes('href="#content"'));
     assert(body.includes('<main id="content">'));

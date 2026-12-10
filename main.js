@@ -1,4 +1,11 @@
 document.addEventListener('DOMContentLoaded', function() {
+  // Published HTML always uses clean canonical URLs. Only direct disk previews
+  // need the relative filenames recorded by the section's static builder.
+  if (window.location.protocol === 'file:') {
+    document.querySelectorAll('a[data-local-href]').forEach(function(link) {
+      link.setAttribute('href', link.getAttribute('data-local-href'));
+    });
+  }
   document.body.classList.add('js-enabled');
 
   var siteFooter = document.querySelector('[data-site-footer]');
