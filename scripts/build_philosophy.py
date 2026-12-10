@@ -28,7 +28,7 @@ LITERARY_LINKS = {
     'Glossa tenebrosa: A Diary on Holding': '/philosophical-fiction#glossa-tenebrosa',
     'Glossa tenebrosa': '/philosophical-fiction#glossa-tenebrosa',
     'Rima Tenebrarum': '/philosophical-fiction#rima-tenebrarum',
-    'Philosophy of the Left-Hand Path': '/philosophy/foundations',
+    'Philosophy of the Left-Hand Path': '/',
 }
 
 def slug(text):
@@ -93,7 +93,7 @@ def markdown(source):
             level, title = len(heading[1]), heading[2]
             anchor = slug(re.sub(r'^\d+\.\s*', '', title))
             if level == 1:
-                # The shared framework heading identifies the section; omit
+                # The page header supplies the main heading; omit
                 # repeated page titles while preserving their permanent anchors.
                 out.append(f'<span id="{anchor}" aria-hidden="true"></span>')
                 continue
@@ -174,7 +174,7 @@ def page(key, title, description, body, extra=None, faq=None):
     template = f'''<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{html.escape(title)} — Denys Spirin</title>
+<title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description, quote=True)}">
 <meta name="author" content="Denys Spirin">
 <meta name="robots" content="index, follow">
@@ -192,23 +192,28 @@ def page(key, title, description, body, extra=None, faq=None):
 <nav class="site-nav" aria-label="Primary"><div class="nav-links">
 <a href="/">Books</a><a href="/philosophical-fiction">Philosophical Fiction</a><a href="/other-books">Other Books</a><a href="/philosophy/foundations" aria-current="true">Philosophy</a><a href="/articles">Articles</a><a href="/essays">Essays</a>
 </div></nav>
-<header class="philosophy-header"><h1 class="framework-title">Philosophy of the Left-Hand Path — Conceptual Framework</h1>
+<header class="philosophy-header"><h1 class="framework-title">{html.escape(title)}</h1>
 </header>
 <nav class="philosophy-tabs" aria-label="Philosophy section">{nav}</nav>
 <main id="content">{body}</main>
 <footer data-site-footer><p>© 2026 Denys Spirin</p><p>Contact: <a href="mailto:denys.spirin@gmail.com">denys.spirin@gmail.com</a></p></footer>
 <script src="/main.js?v=20260918-backup-address-1" defer></script>
 </div></body></html>'''
-    # Explicit relative file paths also work when the catalogue is opened with
-    # file://. Cloudflare normalizes .html URLs to the canonical clean routes.
-    # Canonical, Open Graph and JSON-LD URLs remain absolute and unchanged.
+    # Relative file paths keep file:// previews usable. The Worker substitutes
+    # data-canonical-href when serving HTML, so published links use clean URLs
+    # directly rather than taking a redirect through the preview filenames.
     def local_link(match):
         url = urlsplit('/' + html.unescape(match[2]))
         path = url.path.lstrip('/') or 'index.html'
         if not posixpath.splitext(path)[1]:
             path += '.html'
         relative = posixpath.relpath(path, 'philosophy')
-        return f'{match[1]}="{html.escape(urlunsplit(("", "", relative, url.query, url.fragment)), quote=True)}"'
+        attribute = f'{match[1]}="{html.escape(urlunsplit(("", "", relative, url.query, url.fragment)), quote=True)}"'
+        if match[1] == 'href' and path.endswith('.html'):
+            canonical_path = '/' if path == 'index.html' else '/' + path.removesuffix('.html')
+            canonical = urlunsplit(('', '', canonical_path, url.query, url.fragment))
+            attribute += f' data-canonical-href="{html.escape(canonical, quote=True)}"'
+        return attribute
     template = re.sub(r'\b(href|src)="/([^\"]*)"', local_link, template)
     (ROOT / 'philosophy' / (key + '.html')).write_text(template, encoding='utf-8')
 

@@ -53,6 +53,7 @@ for path in pages:
     ids = [node['id'] for node in doc.select('[id]')]
     assert len(ids) == len(set(ids)), f'Duplicate anchors: {path}'
     title = doc.title.string
+    assert doc.h1.get_text() == title == doc.select_one('meta[property="og:title"]')['content']
     description = doc.select_one('meta[name=description]')['content']
     assert title not in titles and description not in descriptions
     titles.add(title); descriptions.add(description)
@@ -98,6 +99,12 @@ for path in pages:
         assert target.exists(), f'Broken link: {path}: {link["href"]}'
         if url.fragment:
             assert soup(target).find(id=unquote(url.fragment)), f'Broken anchor: {link["href"]}'
+foundations = soup(ROOT / 'philosophy/foundations.html')
+series = next(link for link in foundations.select('article a') if link.get_text() == 'Philosophy of the Left-Hand Path')
+assert series['href'] == '../index.html'
+assert series['data-canonical-href'] == '/'
+assert foundations.select_one('a.skip-link')['href'] == '#content'
+assert foundations.find(id='content') is not None
 for name in ('sitemap.xml', 'sitemap2.xml'):
     tree = ET.fromstring((ROOT / name).read_text(encoding='utf-8'))
     locations = [n.text for n in tree.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
