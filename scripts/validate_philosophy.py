@@ -1,6 +1,7 @@
 """Content/SEO regression checks. Requires BeautifulSoup (pip install beautifulsoup4)."""
 from pathlib import Path
 import html
+import hashlib
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -42,6 +43,11 @@ pages = list((ROOT / 'philosophy').glob('*.html'))
 titles, descriptions = set(), set()
 for path in pages:
     doc = soup(path)
+    stylesheet = path.parent / urlsplit(doc.select_one('link[rel=stylesheet]')['href']).path
+    assert stylesheet.is_file(), f'Missing deployment stylesheet: {stylesheet}'
+    css = stylesheet.read_bytes()
+    assert css == (ROOT / 'styles.css').read_bytes(), 'Generated stylesheet is stale'
+    assert stylesheet.name == 'styles.' + hashlib.sha256(css).hexdigest()[:16] + '.css'
     assert len(doc.select('h1')) == 1
     assert not doc.select('main h1')
     ids = [node['id'] for node in doc.select('[id]')]

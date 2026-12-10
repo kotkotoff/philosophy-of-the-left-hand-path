@@ -4,6 +4,8 @@ Run `python scripts/build_philosophy.py` from the repository root after editing 
 
 Navigation, stylesheets, and scripts use relative file paths with explicit extensions so that opening `index.html` from disk also works. On Cloudflare, asset URL normalization redirects `.html` navigation to the clean canonical routes. Canonical URLs, structured data, sitemaps, and `llms.txt` keep the published URLs.
 
+The builder copies the full stylesheet to `philosophy/styles.<content-hash>.css` and links all four section pages to that file. Commit and deploy this generated CSS with the HTML. Its filename changes whenever the stylesheet changes, so the deployment's year-long immutable CSS cache cannot retain an earlier revision under the same address. Edit only the root `styles.css`; do not edit the generated copy.
+
 The Tenebrosa tab is labeled **Litterae Tenebrarum**; its URL remains `/philosophy/tenebrosa`. Page titles are retained in source files and metadata but omitted inside tabs. The shared framework title supplies the page's main heading; section and question headings remain visible.
 
 - `foundations.md` preserves the supplied author's text. The builder adds anchors and restrained cross-references without rewriting the prose.
