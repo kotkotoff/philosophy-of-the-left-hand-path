@@ -5,12 +5,14 @@ import hashlib
 import json
 import re
 import xml.etree.ElementTree as ET
+from functools import cache
 from urllib.parse import urlsplit, unquote
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://philosophy-of-the-left-hand-path.org'
 
+@cache
 def soup(path):
     return BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
 
@@ -20,8 +22,34 @@ def normalize(value):
 entries = json.loads((ROOT / 'scripts/philosophy/glossary.json').read_text(encoding='utf-8'))
 before = BeautifulSoup(''.join('<div class="term">' + entry['definition_html'] + '</div>' for entry in entries), 'html.parser')
 glossary = soup(ROOT / 'philosophy/glossary.html')
-assert [p.decode_contents() for p in before.select('.term p')] == [p.decode_contents() for p in glossary.select('.term p')], 'Glossary definitions changed'
-assert len(glossary.select('.term')) == 90
+assert [p.get_text() for p in before.select('.term p')] == [p.get_text() for p in glossary.select('.term-definition p')], 'Rendered glossary differs from its source'
+assert len(glossary.select('.term')) == len(entries) == 128
+assert [e['name'] for e in entries] == sorted((e['name'] for e in entries), key=str.casefold)
+baseline = {e['name']: e for e in json.loads((ROOT / 'scripts/philosophy/glossary-before-update.json').read_text(encoding='utf-8'))}
+spec = (ROOT / 'scripts/philosophy/glossary-update.md').read_text(encoding='utf-8')
+retained = re.findall(r'^- (.+)$', re.search(r'^## Retain\n(.*?)^## ', spec, re.M | re.S)[1], re.M)
+by_name = {e['name']: e for e in entries}
+for name in retained:
+    assert by_name[name]['id'] == baseline[name]['id']
+    assert by_name[name]['definition_html'] == baseline[name]['definition_html'], f'Retained definition changed: {name}'
+archive = json.loads((ROOT / 'scripts/philosophy/glossary-archive.json').read_text(encoding='utf-8'))
+assert len(archive) == 8
+for entry in archive:
+    assert entry == baseline[entry['name']]
+    assert entry['name'] not in by_name
+merged = by_name['Qliphah / Qliphoth']
+assert merged['id'] == 'qliphoth'
+assert merged['definition_html'] == baseline['Qliphoth']['definition_html']
+assert glossary.find(id='qliphah').find_parent('section')['id'] == 'qliphoth'
+assert glossary.find(id='black-ocean') and glossary.select_one('#black-ocean a[href="/philosophy/glossary#tiamat"]')
+for section in ('Replace or extend existing entries', 'Add: philosophical corpus', 'Add: Tenebrosa trilogy'):
+    block = re.search(r'^## ' + re.escape(section) + r'\n(.*?)(?=^## |\Z)', spec, re.M | re.S)[1]
+    for name, text in re.findall(r'^### ([^\n]+)\n\n(.*?)(?=^### |\Z)', block, re.M | re.S):
+        text = text.strip().removeprefix('**Both.** ')
+        rendered = BeautifulSoup(by_name[name]['definition_html'], 'html.parser').get_text()
+        assert rendered == text, f'Supplied definition changed: {name}'
+assert glossary.select('input, select, form[role=search]') == []
+assert 'Implementation notes for Codex' not in glossary.get_text()
 for key, filename in [('foundations', 'foundations.md'), ('tenebrosa', 'litterae-tenebrarum.md'), ('questions', 'questions.md')]:
     doc = soup(ROOT / 'philosophy' / (key + '.html'))
     source = (ROOT / 'scripts/philosophy' / filename).read_text(encoding='utf-8')
@@ -34,7 +62,7 @@ for key, filename in [('foundations', 'foundations.md'), ('tenebrosa', 'litterae
     assert [heading.get_text() for heading in headings] == re.findall(r'^#{2,3} (.+)$', source, re.M)
     assert [link['href'] for link in doc.select('.contents a')] == ['#' + heading['id'] for heading in headings]
 tenebrosa = soup(ROOT / 'philosophy/tenebrosa.html')
-assert tenebrosa.select_one('blockquote').get_text(strip=True) == 'The holder holds the name; the name holds the sequence.'
+assert tenebrosa.select_one('blockquote').get_text().strip() == 'The holder holds the name; the name holds the sequence.'
 assert tenebrosa.select_one('article a[href="/philosophy/foundations"]')
 assert tenebrosa.select_one('article a[href="/philosophy/glossary"]')
 for book in ('litterae-tenebrarum', 'ostia-tenebrosa', 'glossa-tenebrosa', 'rima-tenebrarum'):
@@ -119,4 +147,4 @@ for name in ('sitemap.xml', 'sitemap2.xml'):
 for key in ('tenebrosa', 'questions'):
     assert 'https://philosophy-of-the-left-hand-path.org/philosophy/' + key in (ROOT / 'llms.txt').read_text(encoding='utf-8')
 assert 'noindex' not in (ROOT / '_headers').read_text(encoding='utf-8')
-print('PASS: all three source texts preserved; unchanged glossary; complete contents/anchors and book links; 55 FAQ questions and exact answers; Article/FAQPage metadata; all pages indexable and in sitemaps/llms.')
+print('PASS: 128 glossary entries; 75 retained definitions unchanged; supplied additions/replacements exact; 8 archived terms; legacy Qliphah anchor; all article texts, links, metadata, FAQ, sitemaps and llms.')

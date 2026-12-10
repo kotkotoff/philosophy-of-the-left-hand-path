@@ -858,7 +858,7 @@ footer a:hover {
 .foundations-layout { display: grid; grid-template-columns: 215px minmax(0, 1fr); gap: 2rem; align-items: start; }
 .philosophy-prose { max-width: 70ch; overflow-wrap: break-word; }
 .philosophy-prose > [aria-hidden="true"]:first-child + h2 { margin-top: 0; }
-.philosophy-prose p:not(.series-subtitle), .philosophy-prose li, .philosophy-page .term p { text-align: justify; hyphens: auto; }
+.philosophy-prose p:not(.series-subtitle), .philosophy-prose li, .philosophy-page .term-definition p { text-align: justify; hyphens: auto; }
 .concept-comparison { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 1.5rem 0; font-size: .9rem; }
 .concept-comparison th, .concept-comparison td { padding: .65rem; border-bottom: 1px solid #333; vertical-align: top; text-align: left; overflow-wrap: anywhere; }
 .concept-comparison th { color: #d8d8d8; font-weight: normal; border-bottom-color: #666; }
@@ -873,7 +873,8 @@ footer a:hover {
 .philosophy-page .term-title { margin: 0 0 .5rem; font-size: 1.15rem; }
 .philosophy-page .term-title a { text-decoration: none; }
 .philosophy-page .term p { margin-bottom: .5rem; }
-.corpus-label { font-size: .8rem; }
+.philosophy-page .term .corpus-label { font-size: .8rem; color: #999; }
+.philosophy-page .term .term-references { font-size: .85rem; line-height: 1.6; text-align: left; }
 [hidden] { display: none !important; }
 @media (max-width: 760px) {
   .foundations-layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }

@@ -4,118 +4,180 @@
     "id": "abyss",
     "definition_html": "<p>The seam where the Tree encounters difference it cannot derive, rank, or return to unity. The Abyss is not the heap of shells beneath Malkuth. It opens at Daath, where unity and multiplicity meet and the unified knower can no longer remain intact.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Acausality",
     "id": "acausality",
     "definition_html": "<p>The condition of an act or will that is not produced by a prior cause inside the causal chain. Acausality is not randomness. Randomness still belongs to probability, distribution, and law. Acausality names the point where something is posited without derivation from what came before.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Act",
     "id": "act",
     "definition_html": "<p>A definite movement of will into form. An act occurs before its residue hardens into nature, character, law, memory, identity, or world. In the strongest sense, freedom appears as an act not exhausted by its conditions.</p>",
     "sources": [],
-    "related": []
-  },
-  {
-    "name": "Agape",
-    "id": "agape",
-    "definition_html": "<p>Christian universal love, read as love emptied of preference, singularity, and personal distinction. It trains the will to love as a cell loves the body: without choosing, without exclusion, without sovereign attachment.</p>",
-    "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Both"
   },
   {
     "name": "Agential Gap",
     "id": "agential-gap",
     "definition_html": "<p>An openness between available grounds and their settling in which no prior condition determines which ground will become sufficient. It is distinct from epistemic uncertainty and physical indeterminacy.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Albedo / White Work",
+    "id": "albedo",
+    "definition_html": "<p>The second alchemical work: the interval between the withdrawal of the determining authority of salt and the birth of the Name. Its principal image is the White Desert, through which Nobody passes.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [],
+    "alias_names": [
+      "Albedo",
+      "White Work"
+    ]
+  },
+  {
+    "name": "Alchemical Death",
+    "id": "alchemical-death",
+    "definition_html": "<p>The loss of the governing unity of an identity constituted through salt. Memories, desires, bodily capacities and established forms may remain available after their authority over the act has been withdrawn. See <a href=\"/philosophy/glossary#nigredo\">Nigredo</a>.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Nigredo",
+        "url": "/philosophy/glossary#nigredo"
+      }
+    ]
   },
   {
     "name": "Alignment",
     "id": "alignment",
     "definition_html": "<p>The bending of a will into the direction of an attractor until that direction is experienced as its own. Alignment does not require external force. Its completed form is voluntary capture: the will wants what the governing order has taught it to want and can no longer conceive another line.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Amorality",
     "id": "amorality",
     "definition_html": "<p>The position beyond moral law and its inversion. Amorality does not mean evil, cruelty, or license as a code. It means action from one&#39;s own ground, with responsibility for consequence, without appeal to universal good, universal evil, or delegated moral authority.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Antinomianism",
     "id": "antinomianism",
     "definition_html": "<p>The deliberate crossing of inherited law in order to break its metaphysical authority. Its point is not shock, rebellion, or indulgence. Its point is the exposure of prohibition as contingent. A strong antinomian act removes the law&#39;s power to name the will.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Apotheosis",
     "id": "apotheosis",
     "definition_html": "<p>The will&#39;s persistence in its act rather than in the result the act leaves behind. Apotheosis is not a rank, destination, completed state, or final transformation. It is godhood held as movement: the refusal to let an act harden into a nature, law, identity, or throne.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Atelophilia",
     "id": "atelophilia",
     "definition_html": "<p>Love whose object must remain incomplete. Mercy, salvation, instruction, and care can depend on the lack they answer and therefore acquire a stake in its continuation. Atelophilia names the structure in which the giver&#39;s role, institution, or good survives only while another remains deficient.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Attractor",
     "id": "attractor",
     "definition_html": "<p>A determination into which a will has frozen and which it thereafter runs as a law. A wound, role, moral image, goal, identity, ideology, relation, or spiritual path can become an attractor. It acts most completely when its direction is experienced as the will&#39;s own deepest desire.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Author / Authorship",
     "id": "author-authorship",
     "definition_html": "<p>The source that arises locally in a free settling as an act becomes a deed. The author does not stand behind the act as a finished substance; authorship is born in answering.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Bearer",
     "id": "bearer",
     "definition_html": "<p>That in which motives, representations, inherited determinations, and competing grounds are present before a settling. The bearer supplies the conditions and material of an act without thereby determining its answer.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Birth",
     "id": "birth",
     "definition_html": "<p>The institution of a determination that no prior determination supplied as its necessary result. Birth names the primitive opposed to derivation from what was already given.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Black Diamond",
     "id": "black-diamond",
     "definition_html": "<p>The hardened form of the Black Flame after sufficient compression, clearing, and self-positing. It names a will dense enough to survive without bodily support and resist harvest into the demiurgic order.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Black Flame",
     "id": "black-flame",
     "definition_html": "<p>The acausal spark of self-positing will. It is the point through which the subject can refuse delegation, break residue, and stand as origin of its own act. Read strictly, it is an event of burning rather than a stored soul-substance.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Black Ocean",
     "id": "black-ocean",
-    "definition_html": "<p>The primordial full-empty before self-positing, law, cosmos, and divine territory, named through Tiamat. It contains no fixed sides or possibilities because no cut has yet fallen. It is not a god with a face or a source that commands return.</p>",
+    "definition_html": "<p>An image of Tiamat as the full-empty prior to the determination of unity and plurality. See <a href=\"/philosophy/glossary#tiamat\">Tiamat</a>.</p>",
     "sources": [],
+    "related": [
+      {
+        "name": "Tiamat",
+        "url": "/philosophy/glossary#tiamat"
+      }
+    ],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Bondage",
+    "id": "bondage",
+    "definition_html": "<p>Determination of the acts of one will by another will. Salt transmits an established determination; bondage can supply new determinations through the activity of a master. The commands of a departed master may subsequently persist as salt.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -123,20 +185,28 @@
     "id": "carrier",
     "definition_html": "<p>The substrate through which an act appears: body, brain, memory, social formation, language, biography. The carrier remains. Freedom begins when the carrier no longer dictates the act.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Causa Sui",
     "id": "causa-sui",
     "definition_html": "<p>An act that has sunk into its own residue and now acts according to the nature it produced. Causa sui is therefore not the highest freedom. It is self-capture: the will takes its settled determination as its ground and continues from it because it has become what it made.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
-    "name": "Chora",
-    "id": "chora",
-    "definition_html": "<p>Plato&#39;s receptacle, reread as the dark component that resists full formal determination. It marks the element in the particular that the Form cannot absorb.</p>",
-    "sources": [],
+    "name": "Causality",
+    "id": "causality",
+    "definition_html": "<p>The transmission of established determinations. In the metaphysical account of the world, a determination can persist through subsequent events without being instituted anew at each occurrence. Causality is a mode of repetition.</p>",
+    "corpus": "Philosophical Corpus",
+    "sources": [
+      {
+        "name": "Foundations",
+        "url": "/philosophy/foundations"
+      }
+    ],
     "related": []
   },
   {
@@ -144,41 +214,87 @@
     "id": "counter-name",
     "definition_html": "<p>The name returned from the other side of relation. Self-naming holds oneself as a who; naming another holds the other as a who; the counter-name appears when the address crosses back.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Crack / Rima",
+    "id": "crack",
+    "definition_html": "<p>An opening in an established determination through which something new can arise or enter. Within a will it makes an act possible; between wills it makes encounter possible. It can exist without the destruction of the form in which it opens.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Cut",
+        "url": "/philosophy/glossary#cut"
+      },
+      {
+        "name": "Encounter",
+        "url": "/philosophy/glossary#encounter"
+      }
+    ],
+    "alias_names": [
+      "Crack",
+      "Rima"
+    ]
   },
   {
     "name": "Cut",
     "id": "cut",
     "definition_html": "<p>The act that draws a distinction where no line was given. A cut creates its sides rather than selecting between sides already waiting in the field. It marks one face, leaves another unread, and deposits the first determinations from which world, time, causation, unity, and plurality arise.</p>",
     "sources": [],
-    "related": []
+    "related": [
+      {
+        "name": "Crack",
+        "url": "/philosophy/glossary#crack"
+      }
+    ],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Daath",
     "id": "daath",
     "definition_html": "<p>The unsealed station where unity and multiplicity meet without either being allowed to absorb the other. Daath holds intuition and discursion, gathering and division, at once. Its omission reduces the Tree to ten stations and conceals the difference that unity cannot rank. Restored, it is the eleventh station and the first threshold of the Abyss.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Dark Femininity",
     "id": "dark-femininity",
     "definition_html": "<p>The creative motion that receives, holds, transforms, and releases. It draws inward without reducing what it receives to property, product, or role. Lilith is its central figure: depth that transforms and releases sovereign beings.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Dark Knowledge",
     "id": "dark-knowledge",
     "definition_html": "<p>Knowledge through encounter with a Name. It does not reduce the singular to causes, types, or laws. It preserves the irreplaceable and changes the knower.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Darkness",
     "id": "darkness",
-    "definition_html": "<p>The domain of singularity before conceptual illumination. Darkness does not mean blank absence. It means the dense concrete that has not yet been translated into a general category.</p>",
-    "sources": [],
+    "definition_html": "<p>The concrete and singular, considered prior to abstraction into a general category. In the Tenebrosa vocabulary, darkness is also the opening in the order of salt through which an act can arise without an established determination supplying its answer.</p>",
+    "corpus": "Both",
+    "sources": [
+      {
+        "name": "Foundations",
+        "url": "/philosophy/foundations"
+      },
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -186,13 +302,28 @@
     "id": "delegation",
     "definition_html": "<p>The transfer of will, judgment, value, truth, or purpose to an external authority. God, nature, history, society, reason, morality, science, nation, family, and community can all receive delegated will.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Demiurge",
     "id": "demiurge",
     "definition_html": "<p>The world-making will that claims its residue as cosmos. The demiurge is limited rather than absolute. His world is law, order, measure, morality, telos, and harvest. Marduk is the central mythic name for this structure.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Dictation",
+    "id": "dictation",
+    "definition_html": "<p>The determination of the content of another's acts. In the archival model of holding, dictation supplies the entries of a file, whereas holding preserves the unity under which those entries belong to an individual.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -200,6 +331,33 @@
     "id": "disconditioning",
     "definition_html": "<p>The breaking of the link between what one is and what one does. It removes the authority of body, memory, role, fear, diagnosis, habit, or character over the act.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Divine Territory",
+    "id": "divine-territory",
+    "definition_html": "<p>An order sustained by a particular divine will. Its forms, laws and boundaries arise through determinations maintained within that order. Multiple divine territories are possible within a pluralistic ontology.</p>",
+    "corpus": "Philosophical Corpus",
+    "sources": [
+      {
+        "name": "Foundations",
+        "url": "/philosophy/foundations"
+      }
+    ],
+    "related": []
+  },
+  {
+    "name": "Echo",
+    "id": "echo",
+    "definition_html": "<p>An apparent answer that reproduces a determination supplied by the one who addresses the other. Echo can arise through obedience, projection or complete coincidence. It lacks the independently instituted answer characteristic of an encounter.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -207,13 +365,20 @@
     "id": "egregore",
     "definition_html": "<p>A distributed ontovirus sustained by many hosts. Ritual, repetition, shared belief, symbol, and action feed it until it behaves like a collective psychic organism.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
-    "name": "Enlightenment",
-    "id": "enlightenment",
-    "definition_html": "<p>A Right-Hand Path resolution when it means dissolution of the individual center into emptiness, non-duality, awareness, Tao, Brahman, or cosmic order. Its danger lies in treating release from ego as release from will.</p>",
-    "sources": [],
+    "name": "Encounter",
+    "id": "encounter",
+    "definition_html": "<p>A relation between wills in which each can refuse the address, supply its own answer and change through the relation. Each retains authorship over its subsequent acts, even when the consequences of the encounter are irreversible.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -221,20 +386,49 @@
     "id": "existence",
     "definition_html": "<p>The appearance of a cooled act as something encounterable. Existence belongs downstream from act. It is the thinnest residue: standing-forth as something that can be met.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "External Name",
     "id": "external-name",
     "definition_html": "<p>A name imposed from outside in order to place the named inside the namer&#39;s order. State documents, religious labels, diagnoses, moral categories, and Adamic naming are external names when they capture rather than recognize.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Farm",
     "id": "farm",
     "definition_html": "<p>The demiurgic world as a system for cultivating, compressing, directing, and harvesting acausal wills. Suffering gives density. Ontoviruses give direction. Death completes the harvest through light, love, paradise, union, salvation, or return.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Fidelity",
+    "id": "fidelity",
+    "definition_html": "<p>The continued participation of a will in a relation while retaining the capacity to act otherwise. Identical outward conduct may arise from fidelity or from a determination that has made departure impossible.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": []
+  },
+  {
+    "name": "First Matter",
+    "id": "first-matter",
+    "definition_html": "<p>The world as encountered at birth, composed of the determinations left by previous acts. In the alchemical account of Tenebrosa, this material consists of salts and provides the conditions of the work.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -242,6 +436,42 @@
     "id": "freedom",
     "definition_html": "<p>An underived settling of an open question in which a ground is established as sufficient and an author arises in giving the answer. Freedom does not require an absence of grounds; it requires that no prior ground determine its own sufficiency.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Both"
+  },
+  {
+    "name": "Freedom and Power",
+    "id": "freedom-and-power",
+    "definition_html": "<p>Freedom concerns authorship of an act; power concerns the capacity to realize its determination. A free will can be deprived of the means of executing its decisions.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Freedom",
+        "url": "/philosophy/glossary#freedom"
+      },
+      {
+        "name": "Sovereignty",
+        "url": "/philosophy/glossary#sovereignty"
+      }
+    ]
+  },
+  {
+    "name": "Gift",
+    "id": "gift",
+    "definition_html": "<p>A determination or material received from another. A gift can provide new possibilities and establish obligations of acceptance, response or return. These obligations can acquire determining authority over the recipient.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -249,20 +479,36 @@
     "id": "gnosis",
     "definition_html": "<p>Recognition of the system as a system. In the strongest sense, gnosis is the moment the will sees the order&#39;s validating mechanism as contingent and begins to withdraw consent.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "God",
     "id": "god",
     "definition_html": "<p>A self-positing will that sustains a territory, gesture, or order. Monotheism falsely inflates one god into the One. A natureless account treats gods as sovereign wills or living Names rather than absolute ground.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Harvest",
     "id": "harvest",
     "definition_html": "<p>The collection of compressed will into the demiurgic order, especially at death. Religious light, warmth, love, homecoming, paradise, nirvana, or union can function as harvest-interfaces.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Hell",
+    "id": "hell",
+    "definition_html": "<p>In its principal Tenebrosa sense, the region in which no one holds. The dissolution of salt threatens the continuity of beings dependent upon it; a being that holds itself through a Name can survive it. Other uses designate excessive determination or an established order of punishment.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -270,6 +516,76 @@
     "id": "heteron",
     "definition_html": "<p>The other understood as positive difference rather than sheer non-being. Heteron is what is not this because it is something else. In the Sitra Achra system, it names the primordial otherness on which the cut has yet to fall, the reserve no determination exhausts.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Holder",
+    "id": "holder",
+    "definition_html": "<p>That which preserves the continuity of an individual. A holder can preserve a name and the sequence of acts associated with it without necessarily determining their content. The distinction between holder and master concerns the authorship of those acts.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Master",
+        "url": "/philosophy/glossary#master"
+      },
+      {
+        "name": "Holding",
+        "url": "/philosophy/glossary#holding"
+      }
+    ]
+  },
+  {
+    "name": "Holding",
+    "id": "holding",
+    "definition_html": "<p>The preservation of individual continuity. In external holding, the holder maintains the name and the name maintains the unity of the sequence. Holding can preserve traces, individual unity or the capacity for further acts.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Self-Holding",
+        "url": "/philosophy/glossary#self-holding"
+      },
+      {
+        "name": "Mutual Holding",
+        "url": "/philosophy/glossary#mutual-holding"
+      },
+      {
+        "name": "Living Continuity",
+        "url": "/philosophy/glossary#living-continuity"
+      },
+      {
+        "name": "Preservation of Traces",
+        "url": "/philosophy/glossary#preservation-of-traces"
+      },
+      {
+        "name": "Preservation of Unity",
+        "url": "/philosophy/glossary#preservation-of-unity"
+      }
+    ]
+  },
+  {
+    "name": "Hope",
+    "id": "hope",
+    "definition_html": "<p>In the descent, the expectation of recompense from an external order. It functions as a final seal when the expectation of reward determines the will's conduct.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -277,6 +593,20 @@
     "id": "initiated-name",
     "definition_html": "<p>A name given inside a living relation between wills. It cannot be invented, requested as entitlement, or used publicly without violation. It marks how one will appears within another&#39;s field.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Intermediary",
+    "id": "intermediary",
+    "definition_html": "<p>A form through which wills can encounter one another: a word, gesture, body, object or shared action. Its function depends on whether it is held as material by the participants or determines their relation in their place.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -284,6 +614,20 @@
     "id": "inversion",
     "definition_html": "<p>The reversal of a system while remaining inside its map. Christian Satanism, reactive rebellion, and moral counter-codes often invert the original structure while preserving its authority.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Left-Hand Path",
+    "id": "left-hand-path",
+    "definition_html": "<p>The path of singular authorship and sovereignty. Its metaphysical aim is the preservation of the capacity to institute and revise determinations, including those through which a will maintains its own continuity.</p>",
+    "corpus": "Philosophical Corpus",
+    "sources": [
+      {
+        "name": "Foundations",
+        "url": "/philosophy/foundations"
+      }
+    ],
     "related": []
   },
   {
@@ -291,13 +635,24 @@
     "id": "lehavah",
     "definition_html": "<p>The cut held in the hand that made it: an act performed under neither an authority above it nor a law hardened within it. Lehavah knows the line as its own and keeps the possibility of another line open. It leaves residue but raises none of it into a nature, identity, or rule for the next act. An attractor is Lehavah gone to ash.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Light",
     "id": "light",
-    "definition_html": "<p>The domain of generality, intelligibility, order, law, replaceability, and abstraction. Light is useful as instrument. It becomes a regime when it declares itself ground and erases the singular act that produced it.</p>",
-    "sources": [],
+    "definition_html": "<p>Generality and the order of established determinations. In the Tenebrosa vocabulary, light is the order of salt: conduct and identities become recognizable through the persistence of what has already been instituted.</p>",
+    "corpus": "Both",
+    "sources": [
+      {
+        "name": "Foundations",
+        "url": "/philosophy/foundations"
+      },
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -305,48 +660,118 @@
     "id": "light-femininity",
     "definition_html": "<p>Receiving depth placed in service to another&#39;s order. Mary is its central Christian image: receptive, obedient, fertile, and governed. Its sexuality is regulated toward reproduction, service, purity, or divine purpose.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Living Continuity",
+    "id": "living-continuity",
+    "definition_html": "<p>The preservation of an individual together with its capacity to perform further acts of its own. The persistence of traces or the unity of a recorded history is insufficient to establish living continuity.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
-    "name": "Logos",
-    "id": "logos",
-    "definition_html": "<p>The ordering word or rational structure of reality. In the corpus, Logos is reread as a trace of naming and will rather than universal reason. Christianity gives Logos to God; the Left-Hand Path retrieves naming as act.</p>",
-    "sources": [],
-    "related": []
+    "name": "Master",
+    "id": "master",
+    "definition_html": "<p>A will that determines the answers of another. A master may also function as a holder, but the preservation of an individual's continuity and the determination of its acts are distinct operations.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Holder",
+        "url": "/philosophy/glossary#holder"
+      },
+      {
+        "name": "Dictation",
+        "url": "/philosophy/glossary#dictation"
+      },
+      {
+        "name": "Bondage",
+        "url": "/philosophy/glossary#bondage"
+      }
+    ]
   },
   {
     "name": "Matter",
     "id": "matter",
     "definition_html": "<p>Persisting determination available as material for further acts. Matter is sediment hardened enough to constrain and carry subsequent activity without having to be instituted anew at each occurrence.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
-    "name": "Meon",
-    "id": "meon",
-    "definition_html": "<p>Relative non-being: absence, resistance, or indeterminacy that still bears relation to being. In the Dark Name system, meon helps name the dark component that makes the singular exceed form.</p>",
-    "sources": [],
+    "name": "Mutual Holding",
+    "id": "mutual-holding",
+    "definition_html": "<p>The participation of more than one will in the preservation of a unity. Where each participant retains authorship of its contribution, mutual holding can take the form of synergy.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
     "name": "Name",
     "id": "name",
-    "definition_html": "<p>The act&#39;s reference to itself as act. A Name does not primarily describe a being or list its properties. It is the hold by which a will remains present in its cutting instead of dissolving into the undivided or identifying itself with the residue it leaves.</p>",
-    "sources": [],
-    "related": []
-  },
-  {
-    "name": "Natural Will",
-    "id": "natural-will",
-    "definition_html": "<p>In Christian theology, the will aligned with nature as God created and perfects it. The corpus reads it as will absorbed into divine order.</p>",
-    "sources": [],
-    "related": []
+    "definition_html": "<p>The determination through which a will holds its singularity across acts of authorship. The Name establishes continuity without attributing a fixed nature to the author. In the metaphysics of holding, it is the unity through which successive acts belong to one individual. A spoken or written name can preserve its trace.</p>",
+    "corpus": "Both",
+    "sources": [
+      {
+        "name": "Foundations",
+        "url": "/philosophy/foundations"
+      },
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Self-Holding",
+        "url": "/philosophy/glossary#self-holding"
+      },
+      {
+        "name": "Self-Naming",
+        "url": "/philosophy/glossary#self-naming"
+      },
+      {
+        "name": "Holder",
+        "url": "/philosophy/glossary#holder"
+      }
+    ]
   },
   {
     "name": "Nature",
     "id": "nature",
     "definition_html": "<p>In the rejected sense, nature means svabhava: a self-standing essence. In the usable sense, nature means repeated response, a habit of answering that has hardened into residue.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Natureless Voluntarism",
+    "id": "natureless-voluntarism",
+    "definition_html": "<p>An account of agency grounded in the act of will rather than in a substantial agent or an inherent nature. The bearer supplies the conditions of an act; authorship arises locally in the free settling. The Name provides continuity across acts of authorship.</p>",
+    "corpus": "Philosophical Corpus",
+    "sources": [
+      {
+        "name": "Foundations",
+        "url": "/philosophy/foundations"
+      }
+    ],
     "related": []
   },
   {
@@ -354,13 +779,54 @@
     "id": "naturelessness",
     "definition_html": "<p>The absence of a fixed answer held in advance. Naturelessness does not erase the carrier, body, history, or residue. It removes their authority over the act.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Nightside",
     "id": "nightside",
     "definition_html": "<p>The term has two related uses in the corpus. In Qliphothic maps, it is the Tree&#39;s underside: the field of suppressed faces deposited by sealed determinations. In the Lilithian context, it is a living acausal territory sustained by Lilith&#39;s will. Neither sense is identical with the Sitra Achra, and a fixed Nightside ladder can become another form of capture.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Nigredo / Black Work",
+    "id": "nigredo",
+    "definition_html": "<p>The first alchemical work, associated with solve and the raven. It withdraws the determining authority of salt while leaving its forms and contents available for further acts. See <a href=\"/philosophy/glossary#alchemical-death\">Alchemical Death</a>.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Alchemical Death",
+        "url": "/philosophy/glossary#alchemical-death"
+      },
+      {
+        "name": "Albedo",
+        "url": "/philosophy/glossary#albedo"
+      }
+    ],
+    "alias_names": [
+      "Nigredo",
+      "Black Work"
+    ]
+  },
+  {
+    "name": "Nobody",
+    "id": "nobody",
+    "definition_html": "<p>The one who has withdrawn the authority of an inherited identity and has yet to bring forth a Name. Nobody can perform an act, but the occurrence of an act alone does not establish self-holding.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -368,13 +834,41 @@
     "id": "node",
     "definition_html": "<p>The minimal holder of distinction. A node is the point at which something appears to someone. Subject, object, space, time, language, mathematics, law, and reflection arise from held distinction.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Not/One",
     "id": "not-one",
     "definition_html": "<p>The relation in which plurality is held together without being reduced to an underlying unity. The slash marks the cut that both separates and relates: neither fusion into One nor dispersion into unrelated units.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Nothing, the",
+    "id": "nothing",
+    "definition_html": "<p>The cessation of determination without the institution of a new act. The absence of a governing command leaves an opening which can be occupied by the decisions of another will.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": []
+  },
+  {
+    "name": "Ontological Pluralism",
+    "id": "ontological-pluralism",
+    "definition_html": "<p>The possibility of multiple acausal wills and distinct orders sustained by them. Individual wills arise through distinction and can maintain their singularity through their Names. Plurality need not form a closed totality of eternal substances or depend upon a common absolute ground.</p>",
+    "corpus": "Philosophical Corpus",
+    "sources": [
+      {
+        "name": "Foundations",
+        "url": "/philosophy/foundations"
+      }
+    ],
     "related": []
   },
   {
@@ -382,13 +876,28 @@
     "id": "ontologization",
     "definition_html": "<p>The conversion of a subject&#39;s act, distinction, code, or construct into an apparent feature of reality. Philosophy repeatedly produces something, forgets the production, then submits to the product.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Ontovirus",
     "id": "ontovirus",
     "definition_html": "<p>A construct that fuses worldview, moral demand, and identity. It installs a picture of reality, generates obligation from it, and makes the host experience that obligation as selfhood.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Ouroboros",
+    "id": "ouroboros",
+    "definition_html": "<p>The figure of self-holding through renewed activity. The serpent sustains its circle by biting its own tail. The Name persists through the will's continued holding of itself.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -396,48 +905,129 @@
     "id": "postulate",
     "definition_html": "<p>An act of positing without external proof. Every ontology rests on a postulate. The sovereign subject admits the postulate as his own. The delegated subject hides it behind authority. The postulate of freedom names the primitive required where explanation by prior determination ends: that an open question can be settled without its answer being derived from what preceded it.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Preservation of Traces",
+    "id": "preservation-of-traces",
+    "definition_html": "<p>The retention of records, memories and effects of a person's acts. Such traces can survive and accumulate after the acting individual has ceased to participate in their production.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
-    "name": "Prasanga",
-    "id": "prasanga",
-    "definition_html": "<p>Reduction to absurdity in Madhyamaka dialectic. Its force depends on inference and contradiction. The corpus uses it to press Madhyamaka on whether logic is merely conventional or exempt from emptiness.</p>",
-    "sources": [],
+    "name": "Preservation of Unity",
+    "id": "preservation-of-unity",
+    "definition_html": "<p>The maintenance of a single name or identity under which different traces and events belong to one history. This form of preservation does not by itself establish the survival of the capacity to act.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
-    "name": "Qliphah",
-    "id": "qliphah",
-    "definition_html": "<p>The face of a determination that a Sephirah casts off and disowns. A Qliphah does not attach to a pure principle from outside. It is produced by the same act that establishes the principle and helps secure that principle by carrying what it excludes.</p>",
-    "sources": [],
+    "name": "Promise",
+    "id": "promise",
+    "definition_html": "<p>A determination instituted in anticipation of future participation. A promise can preserve a relation, or its prior institution can become sufficient to determine the subsequent conduct of the one who made it.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
-    "name": "Qliphoth",
+    "name": "Qliphah / Qliphoth",
     "id": "qliphoth",
     "definition_html": "<p>The suppressed halves of the cuts sealed by the Sephiroth. They form the Tree&#39;s reflection because every Qliphah remains bound to the determination that cast it off. The Qliphoth are neither primordial Chaos nor the Sitra Achra itself. Treated as fixed stations, they reproduce the structure of the Tree in reverse.</p>",
     "sources": [],
-    "related": []
+    "related": [
+      {
+        "name": "Sephiroth",
+        "url": "/philosophy/glossary#sephiroth"
+      },
+      {
+        "name": "Tree",
+        "url": "/philosophy/glossary#tree"
+      }
+    ],
+    "aliases": [
+      "qliphah"
+    ],
+    "alias_names": [
+      "Qliphah",
+      "Qliphoth"
+    ],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Ratzon",
     "id": "ratzon",
     "definition_html": "<p>The primal will assigned to Kether: the acausal act after it has acquired a fixed heading toward unity. Ratzon is the gesture congealed into a nature and made to emanate according to what it has become. It is the first attractor and the opening seal of the Tree.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Relation",
     "id": "relation",
     "definition_html": "<p>The charged gap between Names. Relation fails when it becomes hierarchy, possession, fusion, role, category, or function. Living relation holds two Names apart and together.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Both"
+  },
+  {
+    "name": "Renewal",
+    "id": "renewal",
+    "definition_html": "<p>The continuation of a determination through a further act of will. The same determination may be instituted repeatedly while each occurrence retains its own settling. Renewal is especially significant for fidelity and synergy.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Repetition",
+        "url": "/philosophy/glossary#repetition"
+      },
+      {
+        "name": "Fidelity",
+        "url": "/philosophy/glossary#fidelity"
+      },
+      {
+        "name": "Synergy",
+        "url": "/philosophy/glossary#synergy"
+      }
+    ]
   },
   {
     "name": "Repetition",
     "id": "repetition",
-    "definition_html": "<p>The carrying forward of an instituted determination without a new settling of the question it answers. Causality, habit, law, and nature belong to repetition insofar as a prior determination continues to govern later events.</p>",
-    "sources": [],
+    "definition_html": "<p>The continuation of an established determination without a new settling. Identical conduct may also result from a renewed act of will; repetition in this technical sense concerns the authority of the previous determination rather than the similarity of successive actions.</p>",
+    "corpus": "Both",
+    "sources": [
+      {
+        "name": "Foundations",
+        "url": "/philosophy/foundations"
+      },
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -445,48 +1035,225 @@
     "id": "reshimu",
     "definition_html": "<p>The trace left by an act after it has occurred. In the revised reading of tzimtzum, reshimu is not merely a remnant of withdrawn light. It is the deed cooled into an encounterable form: the mark from which a station, world, history, or identity may be built.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Residue",
     "id": "residue",
     "definition_html": "<p>Whatever remains encounterable after an act: trace, form, time, place, causation, habit, identity, or world. Residue is real and resists later wills, but it is not a nature beneath the act. Capture begins when a will mistakes what it deposited for what it is.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Right-Hand Path",
     "id": "right-hand-path",
     "definition_html": "<p>The path of return, surrender, union, obedience, dissolution, or absorption into a greater whole. Its forms include monotheism, mystical unity, moral universalism, cosmic harmony, and secular collectivism.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Rubedo / Red Work",
+    "id": "rubedo",
+    "definition_html": "<p>The third alchemical work: the encounter of wills that retain their distinction. Its marriage is represented by the red king and the black queen. Its unity is relational and allows the participants to change one another without compulsory fusion.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Encounter",
+        "url": "/philosophy/glossary#encounter"
+      },
+      {
+        "name": "Albedo",
+        "url": "/philosophy/glossary#albedo"
+      }
+    ],
+    "alias_names": [
+      "Rubedo",
+      "Red Work"
+    ]
+  },
+  {
+    "name": "Salt",
+    "id": "salt",
+    "definition_html": "<p>A determination that persists after the act that instituted it has passed. In the alchemical vocabulary, salt is the energy left by an acting will. It preserves form, enables repetition and supplies material for further acts. It can also sustain an identity or determine subsequent conduct in place of its author.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Sediment",
+        "url": "/philosophy/glossary#sediment"
+      },
+      {
+        "name": "Residue",
+        "url": "/philosophy/glossary#residue"
+      },
+      {
+        "name": "Repetition",
+        "url": "/philosophy/glossary#repetition"
+      }
+    ]
+  },
+  {
+    "name": "Satan",
+    "id": "satan",
+    "definition_html": "<p>In the Tenebrosa metaphysics, the figure associated with refusal of submission, temptation and the possibility of holding beyond the established order of light. The question of a holder who preserves another will without dictating its acts remains open.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
+  },
+  {
+    "name": "Seal",
+    "id": "seal",
+    "definition_html": "<p>A determination that establishes belonging and can preserve the continuity of the one who bears it. Received names, oaths, commandments and promises of salvation can function as seals. Distinguish Sealing, the operation that fixes one face of a cut as authoritative.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Sealing",
+        "url": "/philosophy/glossary#sealing"
+      },
+      {
+        "name": "Name",
+        "url": "/philosophy/glossary#name"
+      },
+      {
+        "name": "Holder",
+        "url": "/philosophy/glossary#holder"
+      }
+    ]
   },
   {
     "name": "Sealing",
     "id": "sealing",
     "definition_html": "<p>The operation by which one face of a cut is selected, ranked, and presented as the determination while the other is suppressed as its Qliphah. Sealing turns a contingent act into an apparent feature of reality and converts a living cut into a law.</p>",
     "sources": [],
-    "related": []
+    "related": [
+      {
+        "name": "Seal",
+        "url": "/philosophy/glossary#seal"
+      },
+      {
+        "name": "Cut",
+        "url": "/philosophy/glossary#cut"
+      }
+    ],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Second, the",
+    "id": "second",
+    "definition_html": "<p>Another will whose answer cannot be supplied by the first. The Second introduces a relation irreducible to self-identity and repetition. See <a href=\"/philosophy/glossary#encounter\">Encounter</a> and <a href=\"/philosophy/glossary#echo\">Echo</a>.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Encounter",
+        "url": "/philosophy/glossary#encounter"
+      },
+      {
+        "name": "Echo",
+        "url": "/philosophy/glossary#echo"
+      }
+    ]
   },
   {
     "name": "Sediment",
     "id": "sediment",
     "definition_html": "<p>An instituted determination carried forward in repetition after the act that established it. Sediment allows a past settling to operate without being settled anew and can harden into habit, character, law, or nature. In the Qliphothic analysis, the term also names the remainder produced by a determination imposed upon a plural field.</p>",
     "sources": [],
-    "related": []
+    "related": [
+      {
+        "name": "Salt",
+        "url": "/philosophy/glossary#salt"
+      },
+      {
+        "name": "Residue",
+        "url": "/philosophy/glossary#residue"
+      }
+    ],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Self",
     "id": "self",
     "definition_html": "<p>No permanent substance standing behind separate acts as their author. Before a settling there is a bearer; in a free settling an author arises locally. The Name can take separate acts and authors as one without deriving their unity from a fixed nature.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Self-Closure",
     "id": "self-closure",
     "definition_html": "<p>The acausal turning of the will upon itself. It stops the regress of external grounding by positing itself as its own ground. Its strong form is open recursion rather than sealed self-nature.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Self-Holding",
+    "id": "self-holding",
+    "definition_html": "<p>The preservation of a will's continuity through its own Name. Its continuation depends upon the activity of holding rather than upon a permanent substance or an externally maintained identity.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Name",
+        "url": "/philosophy/glossary#name"
+      },
+      {
+        "name": "Holding",
+        "url": "/philosophy/glossary#holding"
+      },
+      {
+        "name": "Ouroboros",
+        "url": "/philosophy/glossary#ouroboros"
+      }
+    ]
+  },
+  {
+    "name": "Self-Naming",
+    "id": "self-naming",
+    "definition_html": "<p>The act through which a will institutes the unity of its own authorship. This unity can persist across changes in the properties, conduct and history of its bearer.</p>",
+    "corpus": "Philosophical Corpus",
+    "sources": [
+      {
+        "name": "Foundations",
+        "url": "/philosophy/foundations"
+      }
+    ],
     "related": []
   },
   {
@@ -494,13 +1261,28 @@
     "id": "self-naturing",
     "definition_html": "<p>The fall into claimed residue. It occurs when a being looks at its product, habit, wound, character, role, or history and says: &quot;this is me.&quot;</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Sephiroth",
     "id": "sephiroth",
     "definition_html": "<p>The stations of the Tree understood as sealed cuts. Each Sephirah displays one face of a determination, suppresses what does not fit it, and directs wills along the resulting vector. Taken together, the Sephiroth form an architecture that bends difference toward unity.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Sequence",
+    "id": "sequence",
+    "definition_html": "<p>The succession of acts and events associated with one name. In the archival model, the holder holds the name and the name holds the sequence, without necessarily prescribing the contents of its successive entries.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -508,13 +1290,46 @@
     "id": "settling",
     "definition_html": "<p>The act by which an open question receives a determinate answer and one ground is instituted as sufficient. Conditions can supply motives, reasons, tendencies, and constraints; settling is the point at which one answer becomes actual.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Sex / Sexuality",
     "id": "sex-sexuality",
     "definition_html": "<p>The structure of how wills create and meet. Masculine and feminine name directions of creation rather than chromosomes: casting outward, drawing inward, transforming, releasing, claiming, or subjugating.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Shared Act",
+    "id": "shared-act",
+    "definition_html": "<p>An act in which distinct wills participate as authors. Its material can include words, bodies, gestures and established determinations held together by the participants. See <a href=\"/philosophy/glossary#synergy\">Synergy</a>.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Synergy",
+        "url": "/philosophy/glossary#synergy"
+      }
+    ]
+  },
+  {
+    "name": "Sin",
+    "id": "sin",
+    "definition_html": "<p>Transgression whose form is supplied by the prohibition it violates. The law continues to determine conduct through its inversion.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -522,27 +1337,36 @@
     "id": "sitra-achra",
     "definition_html": "<p>The Other Side understood as the cut held open. It is neither Tiamat before distinction nor the Qliphoth produced by sealed distinctions. The Sitra Achra begins once a cut has drawn two sides and sustains them without dissolving them into the undivided, ranking one above the other, or gathering both into a higher unity.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Soul",
     "id": "soul",
     "definition_html": "<p>Rejected as an essence placed inside the person. The older word was reaching toward freedom, survival, and divine spark, yet misplaced them in a substance. The spark survives only as act.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Sovereignty",
     "id": "sovereignty",
     "definition_html": "<p>The condition of a will that draws authority from itself. Sovereignty includes authorship, responsibility, refusal of alibis, and the right to withdraw consent from every external order.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
-    "name": "Svabhava",
-    "id": "svabhava",
-    "definition_html": "<p>Own-being: what a thing would be in itself, unproduced and non-dependent. Nagarjuna&#39;s demolition of svabhava is accepted. The disagreement concerns the meaning of the vacancy left behind.</p>",
-    "sources": [],
+    "name": "Synergy",
+    "id": "synergy",
+    "definition_html": "<p>Joint authorship of an act by distinct wills, each retaining the capacity to supply or withhold its contribution. The unity belongs to the shared act. Coordination imposed by a third will does not in itself establish synergy.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -550,6 +1374,20 @@
     "id": "telos",
     "definition_html": "<p>A final end that claims authority over the path. Telos is residue projected forward. Any path with a fixed destination risks becoming an attractor.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Temptation",
+    "id": "temptation",
+    "definition_html": "<p>An address that opens a possibility while leaving its realization to the one addressed. A prescribed response, including compulsory worship or rebellion, can establish a new seal instead.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -557,41 +1395,60 @@
     "id": "the-one",
     "definition_html": "<p>The maximal projection of unity, source, totality, or absolute ground. It appears as God, Being, Brahman, Dao, Nature, Matter, History, Society, or the Universe. Its function is to absorb plurality into a single authority.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Tiamat",
     "id": "tiamat",
     "definition_html": "<p>The living interval at the birth of determination, where inherited determinacy has ceased and a new determination has not yet taken form. Earlier volumes describe Tiamat as the undivided full-empty before the cut; <em>Not/One</em> makes explicit that it is no hidden substance, realm, or primordial thing.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Both"
   },
   {
     "name": "Tikkun",
     "id": "tikkun",
     "definition_html": "<p>The Kabbalistic work of repair: gathering fallen sparks, mending the vessels, and returning dispersed light toward unity. The corpus accepts that acts remake the world but rejects their conscription to return. Tikkun turns the power that draws distinctions toward undoing them.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Time",
     "id": "time",
     "definition_html": "<p>The persistence of the asymmetry instituted by a cut. The cut establishes before and after; sediment carries that asymmetry forward as duration. Time therefore belongs to the persistence of determination rather than to a container existing independently of acts.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Transparency",
     "id": "transparency",
     "definition_html": "<p>The refusal to hide one&#39;s postulate behind objective truth, God, nature, morality, reason, society, or science. A transparent subject admits: this binds because I hold it.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Tree",
     "id": "tree",
     "definition_html": "<p>The structure produced when cuts are sealed and directed toward unity. Each station keeps one face, suppresses another, and presents the resulting determination as part of the order of being. The Tree is not the source of the act but the hardened residue of acts arranged as a descent and a path of return.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "Two Hands",
+    "id": "two-hands",
+    "definition_html": "<p>The image of two wills holding one cup. Each can release it, and their continued participation sustains the shared act. It illustrates synergy and the difference between freely renewed fidelity and irrevocable necessity.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -599,13 +1456,50 @@
     "id": "tzimtzum",
     "definition_html": "<p>The contraction by which Ain Soph is said to withdraw and make room for a finite world. Read through the cut, it is the act that first establishes a center and an outside, laying the boundary the boundless was said to lack. The causal world begins on the near side of this act.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Unfallen",
     "id": "unfallen",
     "definition_html": "<p>A will that lives in its act without fastening itself to the result the act leaves behind. The unfallen will produces residue, time, identity, and world, but does not take them as its nature or destiny. Its persistence is continually renewed through the Name rather than secured by submission to a fixed order.</p>",
     "sources": [],
+    "related": [],
+    "corpus": "Philosophical Corpus"
+  },
+  {
+    "name": "White Desert",
+    "id": "white-desert",
+    "definition_html": "<p>The interval in which inherited determinations remain present but have lost their governing authority, while a Name has yet to be established. See <a href=\"/philosophy/glossary#albedo\">Albedo</a> and <a href=\"/philosophy/glossary#nobody\">Nobody</a>.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
+    "related": [
+      {
+        "name": "Albedo",
+        "url": "/philosophy/glossary#albedo"
+      },
+      {
+        "name": "Nobody",
+        "url": "/philosophy/glossary#nobody"
+      }
+    ]
+  },
+  {
+    "name": "White Stone",
+    "id": "white-stone",
+    "definition_html": "<p>The image of a name bestowed by another which can fit its recipient so precisely that it is mistaken for a self-instituted Name. It symbolizes the possibility of a new seal within the white work.</p>",
+    "corpus": "Tenebrosa",
+    "sources": [
+      {
+        "name": "Litterae Tenebrarum",
+        "url": "/philosophy/tenebrosa"
+      }
+    ],
     "related": []
   },
   {
@@ -613,20 +1507,23 @@
     "id": "will",
     "definition_html": "<p>The cut taken from within as the act of cutting. No completed will or hidden faculty stands behind the act and chooses from ready-made alternatives. The will arises in drawing and sustaining a distinction; what later appears as its character or nature is residue left by earlier cuts.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Both"
   },
   {
     "name": "World",
     "id": "world",
     "definition_html": "<p>Residue at scale: body, law, institution, time, history, language, morality, and reality as encountered. The world constantly tells the will what it is. Freedom begins when that naming loses authority.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   },
   {
     "name": "Zero-Ontology",
     "id": "zero-ontology",
     "definition_html": "<p>The refusal to produce a final account of mind-independent reality. Every ontology rests on a postulate and every term remains an instrument. Zero-ontology keeps the tool from hardening into a new absolute.</p>",
     "sources": [],
-    "related": []
+    "related": [],
+    "corpus": "Philosophical Corpus"
   }
 ]

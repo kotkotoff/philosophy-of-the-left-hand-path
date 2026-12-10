@@ -39,6 +39,7 @@ def plain(text):
 
 entries = json.loads((CONTENT / 'glossary.json').read_text(encoding='utf-8'))
 terms = {e['name'].lower(): e['id'] for e in entries}
+terms.update({name.lower(): e['id'] for e in entries for name in e.get('alias_names', [])})
 linked = set()
 linked_books = set()
 
@@ -146,13 +147,14 @@ def question_metadata(source):
 def term_html(entry):
     anchor, name = entry['id'], html.escape(entry['name'])
     corpus = entry.get('corpus')
-    result = f'<section class="term" id="{anchor}"' + (f' data-corpus="{corpus}"' if corpus else '') + f'><h2 class="term-title"><a href="#{anchor}">{name}</a></h2>{entry["definition_html"]}'
+    aliases = ''.join(f'<span id="{alias}" aria-hidden="true"></span>' for alias in entry.get('aliases', []))
+    result = f'<section class="term" id="{anchor}"' + (f' data-corpus="{corpus}"' if corpus else '') + f'>{aliases}<h2 class="term-title"><a href="#{anchor}">{name}</a></h2><div class="term-definition">{entry["definition_html"]}</div>'
     if corpus:
-        assert corpus in ('Philosophical Corpus', 'Tenebrosa Trilogy', 'Both')
+        assert corpus in ('Philosophical Corpus', 'Tenebrosa', 'Both')
         result += f'<p class="corpus-label">{corpus}</p>'
     for field, label in [('sources', 'Sources'), ('related', 'Related concepts')]:
         if entry.get(field):
-            result += f'<p>{label}: ' + ', '.join(f'<a href="{html.escape(item["url"], quote=True)}">{html.escape(item["name"])}</a>' for item in entry[field]) + '</p>'
+            result += f'<p class="term-references">{label}: ' + ', '.join(f'<a href="{html.escape(item["url"], quote=True)}">{html.escape(item["name"])}</a>' for item in entry[field]) + '</p>'
     return result + '</section>\n'
 
 def page(key, title, description, body, extra=None, faq=None):
@@ -239,9 +241,10 @@ def build():
         letters.setdefault(entry['name'][0].upper(), entry['id'])
     alphabet = '<nav class="alphabet" aria-label="Glossary alphabet">' + ''.join(f'<a href="#{anchor}">{letter}</a>' for letter, anchor in letters.items()) + '</nav>'
     definitions = ''.join(term_html(e) for e in entries)
+    references = '<p>Sources and context: <a href="/philosophy/foundations">Foundations</a> · <a href="/philosophy/tenebrosa">Litterae Tenebrarum</a> · <a href="/philosophy/questions">Questions and Answers</a>.</p>'
     url = ORIGIN + '/philosophy/glossary'
-    defined = [{'@type': 'DefinedTerm', '@id': url + '#' + e['id'], 'url': url + '#' + e['id'], 'name': e['name'], 'description': plain(e['definition_html']), 'inDefinedTermSet': {'@id': url + '#glossary'}} for e in entries]
-    page('glossary', 'Philosophical Glossary', 'The complete glossary of Denys Spirin’s philosophical works, with permanent term links and alphabetical navigation.', alphabet + '<div id="glossary-entries">' + definitions + '</div>', [{'@type': 'DefinedTermSet', '@id': url + '#glossary', 'name': 'Philosophy of the Left-Hand Path Glossary', 'url': url, 'creator': AUTHOR, 'hasDefinedTerm': defined}])
+    defined = [{'@type': 'DefinedTerm', '@id': url + '#' + e['id'], 'url': url + '#' + e['id'], 'name': e['name'], 'description': plain(e['definition_html']), 'inDefinedTermSet': {'@id': url + '#glossary'}, **({'alternateName': e['alias_names']} if e.get('alias_names') else {})} for e in entries]
+    page('glossary', 'Philosophical Glossary', 'Terms from Denys Spirin’s philosophical corpus and Litterae Tenebrarum: acausality, the Name, salt, holding, encounter, and synergy.', alphabet + references + '<div id="glossary-entries">' + definitions + '</div>', [{'@type': 'DefinedTermSet', '@id': url + '#glossary', 'name': 'Philosophy of the Left-Hand Path Glossary', 'url': url, 'creator': AUTHOR, 'hasDefinedTerm': defined}])
     source = (CONTENT / 'questions.md').read_text(encoding='utf-8')
     page('questions', 'Questions and Answers',
          'Questions and answers on acausality, freedom, the Name, cosmology, salt, holding, and synergy in the philosophical works of Denys Spirin.',
@@ -252,7 +255,7 @@ def build():
              '- [Foundations](https://philosophy-of-the-left-hand-path.org/philosophy/foundations): Complete foundational text and primary sources.',
              '- [Litterae Tenebrarum](https://philosophy-of-the-left-hand-path.org/philosophy/tenebrosa): Will, Holding and Synergy; complete text and primary sources.',
              '- [Questions and Answers](https://philosophy-of-the-left-hand-path.org/philosophy/questions): Author-supplied questions and answers on the philosophical and Tenebrosa corpora.',
-             '- [Philosophical Glossary](https://philosophy-of-the-left-hand-path.org/philosophy/glossary): Definitions and permanent concept links.', '', '## Published philosophical books', '']
+             '- [Philosophical Glossary](https://philosophy-of-the-left-hand-path.org/philosophy/glossary): Definitions from the philosophical corpus and Litterae Tenebrarum, with permanent concept links.', '', '## Published philosophical books', '']
     index.extend(f'- [{title}](https://philosophy-of-the-left-hand-path.org/{route})' for title, route in BOOKS.items())
     index.extend(['', '## Other published resources', '',
                   '- [Book catalogue](https://philosophy-of-the-left-hand-path.org/): Bibliographical records and open-access editions.',

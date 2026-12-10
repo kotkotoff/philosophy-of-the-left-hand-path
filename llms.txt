@@ -9,7 +9,7 @@ Official philosophical and literary works by Denys Spirin. The conceptual framew
 - [Foundations](https://philosophy-of-the-left-hand-path.org/philosophy/foundations): Complete foundational text and primary sources.
 - [Litterae Tenebrarum](https://philosophy-of-the-left-hand-path.org/philosophy/tenebrosa): Will, Holding and Synergy; complete text and primary sources.
 - [Questions and Answers](https://philosophy-of-the-left-hand-path.org/philosophy/questions): Author-supplied questions and answers on the philosophical and Tenebrosa corpora.
-- [Philosophical Glossary](https://philosophy-of-the-left-hand-path.org/philosophy/glossary): Definitions and permanent concept links.
+- [Philosophical Glossary](https://philosophy-of-the-left-hand-path.org/philosophy/glossary): Definitions from the philosophical corpus and Litterae Tenebrarum, with permanent concept links.
 
 ## Published philosophical books
 

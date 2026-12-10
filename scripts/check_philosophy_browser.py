@@ -52,7 +52,7 @@ try:
                         assert page.locator('#what-is-tiamat').is_visible()
                         page.screenshot(path=str(screenshots / f'questions-answer-{width}.png'), full_page=False)
             page.goto(base + '/philosophy/glossary', wait_until='domcontentloaded')
-            assert page.locator('.term:visible').count() == 90
+            assert page.locator('.term:visible').count() == 128
             assert page.locator('input, select').count() == 0
             page.locator('.alphabet a').first.click()
             assert page.evaluate('location.hash') == '#abyss'
@@ -79,7 +79,7 @@ try:
         context.route('**/*', local_asset)
         page = context.new_page()
         page.goto(base + '/philosophy/glossary', wait_until='domcontentloaded')
-        assert page.locator('.term:visible').count() == 90
+        assert page.locator('.term:visible').count() == 128
         assert page.locator('input, select').count() == 0
         page.goto(base + '/philosophy/foundations', wait_until='domcontentloaded')
         assert page.locator('article h2').count() == 13
@@ -112,7 +112,7 @@ try:
                 assert page.url == (ROOT / 'philosophical-fiction.html').as_uri() + '#litterae-tenebrarum'
                 page.go_back(wait_until='domcontentloaded')
                 assert page.url == (ROOT / 'philosophy/tenebrosa.html').as_uri()
-        assert page.locator('.term:visible').count() == 90
+        assert page.locator('.term:visible').count() == 128
         page.get_by_role('navigation', name='Primary', exact=True).get_by_role('link', name='Philosophy', exact=True).click()
         page.locator('article a[href^="glossary.html#"]').first.click()
         assert page.url.startswith((ROOT / 'philosophy/glossary.html').as_uri() + '#')
