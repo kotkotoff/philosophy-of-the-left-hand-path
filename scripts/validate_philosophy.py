@@ -1,0 +1,104 @@
+"""Content/SEO regression checks. Requires BeautifulSoup (pip install beautifulsoup4)."""
+from pathlib import Path
+import html
+import json
+import re
+import xml.etree.ElementTree as ET
+from urllib.parse import urlsplit, unquote
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parents[1]
+ORIGIN = 'https://philosophy-of-the-left-hand-path.org'
+
+def soup(path):
+    return BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
+
+def normalize(value):
+    return ' '.join(value.split())
+
+entries = json.loads((ROOT / 'scripts/philosophy/glossary.json').read_text(encoding='utf-8'))
+before = BeautifulSoup(''.join('<div class="term">' + entry['definition_html'] + '</div>' for entry in entries), 'html.parser')
+glossary = soup(ROOT / 'philosophy/glossary.html')
+assert [p.decode_contents() for p in before.select('.term p')] == [p.decode_contents() for p in glossary.select('.term p')], 'Glossary definitions changed'
+assert len(glossary.select('.term')) == 90
+for key, filename in [('foundations', 'foundations.md'), ('tenebrosa', 'litterae-tenebrarum.md'), ('questions', 'questions.md')]:
+    doc = soup(ROOT / 'philosophy' / (key + '.html'))
+    source = (ROOT / 'scripts/philosophy' / filename).read_text(encoding='utf-8')
+    # Source titles remain in metadata; page bodies intentionally omit them.
+    text = re.sub(r'^# [^\n]+\n', '', source)
+    text = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', text)
+    text = re.sub(r'(?m)^(?:#{1,3} |\d+\. |- |> )', '', text).replace('*', '')
+    assert re.sub(r'\s+', '', text) == re.sub(r'\s+', '', doc.article.get_text()), f'{key} text changed'
+    headings = doc.select('article h2, article h3')
+    assert [heading.get_text() for heading in headings] == re.findall(r'^#{2,3} (.+)$', source, re.M)
+    assert [link['href'] for link in doc.select('.contents a')] == ['#' + heading['id'] for heading in headings]
+tenebrosa = soup(ROOT / 'philosophy/tenebrosa.html')
+assert tenebrosa.select_one('blockquote').get_text(strip=True) == 'The holder holds the name; the name holds the sequence.'
+assert tenebrosa.select_one('article a[href="foundations.html"]')
+assert tenebrosa.select_one('article a[href="glossary.html"]')
+for book in ('litterae-tenebrarum', 'ostia-tenebrosa', 'glossa-tenebrosa', 'rima-tenebrarum'):
+    assert tenebrosa.select_one(f'article a[href="../philosophical-fiction.html#{book}"]')
+pages = list((ROOT / 'philosophy').glob('*.html'))
+titles, descriptions = set(), set()
+for path in pages:
+    doc = soup(path)
+    assert len(doc.select('h1')) == 1
+    assert not doc.select('main h1')
+    ids = [node['id'] for node in doc.select('[id]')]
+    assert len(ids) == len(set(ids)), f'Duplicate anchors: {path}'
+    title = doc.title.string
+    description = doc.select_one('meta[name=description]')['content']
+    assert title not in titles and description not in descriptions
+    titles.add(title); descriptions.add(description)
+    assert doc.select_one('link[rel=canonical]')['href'] == '{{SITE_ORIGIN}}/philosophy/' + path.stem
+    assert doc.select_one('meta[name=robots]')['content'] == 'index, follow'
+    graph = json.loads(doc.select_one('script[type="application/ld+json"]').string)['@graph']
+    for entity in graph:
+        assert entity.get('@type')
+    assert any(e['@type'] == 'Person' and e['@id'] == '{{SITE_ORIGIN}}/#author' for e in graph)
+    if path.stem in ('foundations', 'tenebrosa'):
+        article = next(e for e in graph if e['@type'] == 'Article')
+        assert article['mainEntityOfPage']['@id'].endswith(f'/{path.stem}#webpage')
+        assert doc.select_one('meta[property="og:type"]')['content'] == 'article'
+        if path.stem == 'tenebrosa':
+            assert len(article['citation']) == 4
+            assert any(e['@id'].endswith('#litterae-tenebrarum') for e in article['citation'])
+    if path.stem == 'questions':
+        faq = next(e for e in graph if e['@type'] == 'FAQPage')
+        headings = doc.select('article h3')
+        assert len(faq['mainEntity']) == len(headings) == 55
+        for item, heading in zip(faq['mainEntity'], headings):
+            assert item['@type'] == 'Question'
+            assert item['name'] == heading.get_text()
+            assert item['@id'].endswith('#' + heading['id'])
+            paragraphs = []
+            for sibling in heading.next_siblings:
+                if sibling.name in ('h2', 'h3'):
+                    break
+                if sibling.name:
+                    paragraphs.append(sibling.get_text())
+            assert item['acceptedAnswer']['@type'] == 'Answer'
+            assert normalize(item['acceptedAnswer']['text']) == normalize(' '.join(paragraphs)), f'FAQ answer changed: {heading.get_text()}'
+    # Check every section link and all local content links, including fragments.
+    for link in doc.select('a[href]'):
+        url = urlsplit(link['href'])
+        if url.scheme or url.netloc:
+            continue
+        target = path if not url.path else (ROOT / url.path.lstrip('/') if url.path.startswith('/') else path.parent / url.path)
+        if target.is_dir():
+            target /= 'index.html'
+        if not target.exists():
+            target = target.with_suffix('.html')
+        assert target.exists(), f'Broken link: {path}: {link["href"]}'
+        if url.fragment:
+            assert soup(target).find(id=unquote(url.fragment)), f'Broken anchor: {link["href"]}'
+for name in ('sitemap.xml', 'sitemap2.xml'):
+    tree = ET.fromstring((ROOT / name).read_text(encoding='utf-8'))
+    locations = [n.text for n in tree.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+    for key in ('foundations', 'glossary', 'tenebrosa', 'questions'):
+        assert locations.count('{{SITE_ORIGIN}}/philosophy/' + key) == 1
+    assert not any(u.endswith('/terms') for u in locations)
+for key in ('tenebrosa', 'questions'):
+    assert 'https://philosophy-of-the-left-hand-path.org/philosophy/' + key in (ROOT / 'llms.txt').read_text(encoding='utf-8')
+assert 'noindex' not in (ROOT / '_headers').read_text(encoding='utf-8')
+print('PASS: all three source texts preserved; unchanged glossary; complete contents/anchors and book links; 55 FAQ questions and exact answers; Article/FAQPage metadata; all pages indexable and in sitemaps/llms.')

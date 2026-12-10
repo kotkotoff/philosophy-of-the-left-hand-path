@@ -4,6 +4,18 @@ const SEO_CONTENT_TYPES = ['text/html', 'application/xml', 'text/xml', 'text/pla
 
 export default {
   async fetch(request, env) {
+    const url = new URL(request.url);
+    const path = url.pathname.replace(/\/$/, '');
+    const redirects = {
+      '/terms': '/philosophy/glossary',
+      '/terms.html': '/philosophy/glossary',
+      '/philosophy': '/philosophy/foundations',
+      '/philosophy.html': '/philosophy/foundations',
+    };
+    if (redirects[path]) {
+      // Browsers retain the incoming fragment when Location has no fragment.
+      return Response.redirect(new URL(redirects[path] + url.search, url.origin), 301);
+    }
     const response = await env.ASSETS.fetch(request);
 
     if (response.status !== 200 || request.method !== 'GET') {
@@ -16,10 +28,6 @@ export default {
     }
 
     const body = await response.text();
-    if (!body.includes(SITE_ORIGIN_TOKEN)) {
-      return response;
-    }
-
     const headers = new Headers(response.headers);
     headers.delete('content-encoding');
     headers.delete('content-length');
